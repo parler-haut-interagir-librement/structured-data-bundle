@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=ad63661dc77cfd2f62162de2e794a454c79d482e14d25814bcee486d6839cea9 -->
+<!-- phil-dev source-sha256=8b5407c3690ca2fb0fa97b37960a7d2459041067d02ab1c37e966641f865c1ed -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,13 @@
 Tous les changements notables de `phil/structured-data-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.2-alpha - 2026-12-26
+
+### Sécurité
+
+- Refuse `phil/social-cards` avant la 0.1.4-alpha, sa dernière version de sécurité, quand il est installé ; les
+  versions antérieures ne sont plus acceptées.
 
 ## 0.2.1-alpha - 2026-12-22
 
